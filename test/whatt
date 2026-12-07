@@ -1,0 +1,4 @@
+go get go.mau.fi/whatsmeow
+go get go.mau.fi/whatsmeow/store/sqlstore
+go get modernc.org/sqlite
+go run .
